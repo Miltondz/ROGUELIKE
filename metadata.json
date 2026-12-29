@@ -1,0 +1,6 @@
+{
+  "name": "ASHEN KINGDOMS",
+  "description": "An exploration roguelite prototype built with Three.js and TypeScript (imported from Miltondz/ROGUE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
